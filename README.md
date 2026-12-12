@@ -4,7 +4,7 @@
 
 <img src="./assets/white-belt.gif" alt="Ceinture blanche" width="180" />
 
-[![Portfolio](https://img.shields.io/badge/portfolio-yassine@terminal-2E3440?style=for-the-badge&logo=gnometerminal&logoColor=A3BE8C)](https://TON-SITE-ICI)
+[![Portfolio](https://img.shields.io/badge/portfolio-yassine@terminal-2E3440?style=for-the-badge&logo=gnometerminal&logoColor=A3BE8C)](https://yassinesalihi.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2E3440?style=for-the-badge&logo=linkedin&logoColor=88C0D0)](https://www.linkedin.com/in/yassine-salihi/)
 [![X](https://img.shields.io/badge/X-2E3440?style=for-the-badge&logo=x&logoColor=D8DEE9)](https://x.com/Salihi_Yas)
 [![Codeberg](https://img.shields.io/badge/Codeberg-2E3440?style=for-the-badge&logo=codeberg&logoColor=EBCB8B)](https://codeberg.org/YassineSalihi)
